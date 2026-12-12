@@ -1,0 +1,58 @@
+{
+  "data": [
+    {
+      "id": "44dc9f30-a908-4e50-9b51-1790ba7cba02",
+      "userId": "50dedd0d-8485-492f-94ce-25dd5f9a48d1",
+      "specialization": "Cardiology",
+      "licenseNumber": "CARD-002-2024",
+      "updatedAt": "2026-12-12T11:41:52.561Z",
+      "user": {
+        "id": "50dedd0d-8485-492f-94ce-25dd5f9a48d1",
+        "keycloakId": "d22f385f-4dc7-4964-8e0d-565d852b0001",
+        "email": "dr.johnson@clinic.local",
+        "firstName": "Sarah",
+        "lastName": "Johnson",
+        "role": "doctor",
+        "createdAt": "2026-12-12T11:41:52.561Z",
+        "updatedAt": "2026-12-12T11:41:52.561Z",
+        "deletedAt": null
+      }
+    },
+    {
+      "id": "71d7454a-dfaa-4b88-b414-18f4c88d42a6",
+      "userId": "45be3e3d-eda4-4acb-bb16-229857e9109f",
+      "specialization": "General Practice",
+      "licenseNumber": "GP-001-2024",
+      "updatedAt": "2026-12-12T11:41:52.557Z",
+      "user": {
+        "id": "45be3e3d-eda4-4acb-bb16-229857e9109f",
+        "keycloakId": "e236f6c2-4806-4078-84d7-404d07c77be1",
+        "email": "dr.smith@clinic.local",
+        "firstName": "James",
+        "lastName": "Smith",
+        "role": "doctor",
+        "createdAt": "2026-12-12T11:41:52.557Z",
+        "updatedAt": "2026-12-12T11:41:52.557Z",
+        "deletedAt": null
+      }
+    },
+    {
+      "id": "6d122c63-5d5c-49cd-b775-fbca48afbbc0",
+      "userId": "ff4239f1-1346-4f29-a56a-ff05dce04d56",
+      "specialization": "Neurology",
+      "licenseNumber": "NEUR-003-2024",
+      "updatedAt": "2026-12-12T11:41:52.562Z",
+      "user": {
+        "id": "ff4239f1-1346-4f29-a56a-ff05dce04d56",
+        "keycloakId": "c5667b12-2326-415e-b45c-2a29348e62a2",
+        "email": "dr.williams@clinic.local",
+        "firstName": "Michael",
+        "lastName": "Williams",
+        "role": "doctor",
+        "createdAt": "2026-12-12T11:41:52.562Z",
+        "updatedAt": "2026-12-12T11:41:52.562Z",
+        "deletedAt": null
+      }
+    }
+  ]
+}
